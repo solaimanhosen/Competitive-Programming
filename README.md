@@ -11,7 +11,8 @@ My solutions to competitive programming problems from various online judges, wri
 | [`UVa`](UVa) | [UVa Online Judge](https://onlinejudge.org) | 105 | C++, C, Python |
 | [`LightOJ`](LightOJ) | [LightOJ](https://lightoj.com) | 79 | C++, Java |
 | [`Codeforces`](Codeforces) | [Codeforces](https://codeforces.com) | 49 | C++, C# |
-| | **Total** | **968** | |
+| [`neetcode-submissions`](https://github.com/solaimanhosen/neetcode-submissions) | [NeetCode](https://neetcode.io) | 20 | Python |
+| | **Total** | **988** | |
 
 ## Naming Convention
 
