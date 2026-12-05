@@ -1,0 +1,17 @@
+# Compiled binaries
+a.out
+*.out
+*.exe
+*.o
+*.dSYM/
+
+# Local test I/O
+in.txt
+out.txt
+input.txt
+output.txt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
