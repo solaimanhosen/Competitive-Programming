@@ -9,9 +9,9 @@ My solutions to competitive programming problems from various online judges, wri
 | [`LeetCode`](LeetCode) | [LeetCode](https://leetcode.com) | 504 | C++, Python, Java, Kotlin, C#, C, SQL |
 | [`HackerRank`](HackerRank) | [HackerRank](https://www.hackerrank.com) | 231 | Python, C++, C, JavaScript |
 | [`UVa`](UVa) | [UVa Online Judge](https://onlinejudge.org) | 105 | C++, C, Python |
-| [`LightOJ`](LightOJ) | [LightOJ](https://lightoj.com) | 67 | C++ |
+| [`LightOJ`](LightOJ) | [LightOJ](https://lightoj.com) | 79 | C++, Java |
 | [`Codeforces`](Codeforces) | [Codeforces](https://codeforces.com) | 49 | C++, C# |
-| | **Total** | **956** | |
+| | **Total** | **968** | |
 
 ## Naming Convention
 
