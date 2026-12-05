@@ -11,10 +11,7 @@ My solutions to competitive programming problems from various online judges, wri
 | [`UVa`](UVa) | [UVa Online Judge](https://onlinejudge.org) | 105 | C++, C, Python |
 | [`LightOJ`](LightOJ) | [LightOJ](https://lightoj.com) | 67 | C++ |
 | [`Codeforces`](Codeforces) | [Codeforces](https://codeforces.com) | 49 | C++, C# |
-| [`SPOJ`](SPOJ) | [Sphere Online Judge](https://www.spoj.com) | 8 | C++ |
-| [`Timus`](Timus) | [Timus Online Judge](https://acm.timus.ru) | 8 | C++ |
-| [`Toph`](Toph) | [Toph](https://toph.co) | 4 | C++ |
-| | **Total** | **976** | |
+| | **Total** | **956** | |
 
 ## Naming Convention
 
@@ -26,10 +23,9 @@ Every solution file is named after the judge's problem ID and the official probl
 
 | Judge | Problem ID | Example |
 |---|---|---|
-| UVa, LightOJ, Timus, LeetCode | Problem number | `UVa/10004 - Bicoloring.cpp` |
+| UVa, LightOJ, LeetCode | Problem number | `UVa/10004 - Bicoloring.cpp` |
 | Codeforces | Contest number + problem index | `Codeforces/1914A - Problemsolving Log.cpp` |
-| SPOJ | Problem code | `SPOJ/DIVSUM - Divisor Summation.cpp` |
-| HackerRank, Toph | No numeric ID, so the title only | `HackerRank/Roads and Libraries.cpp` |
+| HackerRank | No numeric ID, so the title only | `HackerRank/Roads and Libraries.cpp` |
 
 Solutions to the same problem in different languages share the name and differ only by extension, e.g. `LeetCode/1 - Two Sum.cpp` and `LeetCode/1 - Two Sum.py`.
 
@@ -53,9 +49,6 @@ HackerRank solutions from a specific contest are kept in a subfolder named after
 ├── HackerRank/
 ├── LeetCode/
 ├── LightOJ/
-├── SPOJ/
-├── Timus/
-├── Toph/
 ├── UVa/
 └── Misc/          # contest template and small practice snippets
 ```
