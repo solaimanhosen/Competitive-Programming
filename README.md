@@ -12,8 +12,8 @@ My solutions to competitive programming problems from various online judges, wri
 | [`LightOJ`](LightOJ) | [LightOJ](https://lightoj.com) | 79 | C++, Java |
 | [`Codeforces`](Codeforces) | [Codeforces](https://codeforces.com) | 60 | C++, C, C# |
 | [`neetcode-submissions`](https://github.com/solaimanhosen/neetcode-submissions) | [NeetCode](https://neetcode.io) | 20 | Python |
-| [`Misc`](Misc) | [SPOJ](https://www.spoj.com), [Timus](https://acm.timus.ru), [Toph](https://toph.co) | 20 | C++ |
-| | **Total** | **1058** | |
+| [`Misc`](Misc) | [SPOJ](https://www.spoj.com), [Timus](https://acm.timus.ru), [CodeChef](https://www.codechef.com), [Toph](https://toph.co), [UVALive](https://icpcarchive.ecs.baylor.edu) | 33 | C++, C |
+| | **Total** | **1071** | |
 
 ## Naming Convention
 
@@ -52,10 +52,12 @@ HackerRank solutions from a specific contest are kept in a subfolder named after
 ├── LeetCode/
 ├── LightOJ/
 ├── UVa/
-└── Misc/          # contest template, practice snippets, and a few SPOJ, Timus and Toph solutions
+└── Misc/          # contest template, practice snippets, and solutions from smaller judges
+    ├── CodeChef/
     ├── SPOJ/
     ├── Timus/
-    └── Toph/
+    ├── Toph/
+    └── UVALive/
 ```
 
 ## Running a Solution
@@ -80,4 +82,4 @@ LeetCode and HackerRank solutions are written for the judge's online editor, so 
 
 ## Misc
 
-[`Misc/template.cpp`](Misc/template.cpp) is the starter template I use for contests: common macros, a fast input reader, and `fli()` / `flo()` helpers that redirect I/O to `in.txt` / `out.txt` for local testing. `Misc/` also has a few small C++ practice snippets that aren't judge problems, plus solutions from judges I only solved a handful of problems on: [`SPOJ`](Misc/SPOJ) (8), [`Timus`](Misc/Timus) (8) and [`Toph`](Misc/Toph) (4). They follow the same naming convention; SPOJ files use the problem code as the ID, and Toph files use the title only.
+[`Misc/template.cpp`](Misc/template.cpp) is the starter template I use for contests: common macros, a fast input reader, and `fli()` / `flo()` helpers that redirect I/O to `in.txt` / `out.txt` for local testing. `Misc/` also has a few small C++ practice snippets that aren't judge problems, plus solutions from judges I only solved a handful of problems on: [`Timus`](Misc/Timus) (12), [`SPOJ`](Misc/SPOJ) (10), [`CodeChef`](Misc/CodeChef) (6), [`Toph`](Misc/Toph) (4) and [`UVALive`](Misc/UVALive) (1). They follow the same naming convention; SPOJ and CodeChef files use the problem code as the ID, and Toph files use the title only.
