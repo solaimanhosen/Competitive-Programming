@@ -12,7 +12,8 @@ My solutions to competitive programming problems from various online judges, wri
 | [`LightOJ`](LightOJ) | [LightOJ](https://lightoj.com) | 79 | C++, Java |
 | [`Codeforces`](Codeforces) | [Codeforces](https://codeforces.com) | 49 | C++, C# |
 | [`neetcode-submissions`](https://github.com/solaimanhosen/neetcode-submissions) | [NeetCode](https://neetcode.io) | 20 | Python |
-| | **Total** | **989** | |
+| [`Misc`](Misc) | [SPOJ](https://www.spoj.com), [Timus](https://acm.timus.ru), [Toph](https://toph.co) | 20 | C++ |
+| | **Total** | **1009** | |
 
 ## Naming Convention
 
@@ -51,7 +52,10 @@ HackerRank solutions from a specific contest are kept in a subfolder named after
 ├── LeetCode/
 ├── LightOJ/
 ├── UVa/
-└── Misc/          # contest template and small practice snippets
+└── Misc/          # contest template, practice snippets, and a few SPOJ, Timus and Toph solutions
+    ├── SPOJ/
+    ├── Timus/
+    └── Toph/
 ```
 
 ## Running a Solution
@@ -76,4 +80,4 @@ LeetCode and HackerRank solutions are written for the judge's online editor, so 
 
 ## Misc
 
-[`Misc/template.cpp`](Misc/template.cpp) is the starter template I use for contests: common macros, a fast input reader, and `fli()` / `flo()` helpers that redirect I/O to `in.txt` / `out.txt` for local testing. `Misc/` also has a few small C++ practice snippets that aren't judge problems.
+[`Misc/template.cpp`](Misc/template.cpp) is the starter template I use for contests: common macros, a fast input reader, and `fli()` / `flo()` helpers that redirect I/O to `in.txt` / `out.txt` for local testing. `Misc/` also has a few small C++ practice snippets that aren't judge problems, plus solutions from judges I only solved a handful of problems on: [`SPOJ`](Misc/SPOJ) (8), [`Timus`](Misc/Timus) (8) and [`Toph`](Misc/Toph) (4). They follow the same naming convention; SPOJ files use the problem code as the ID, and Toph files use the title only.
