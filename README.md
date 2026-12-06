@@ -15,33 +15,16 @@ My solutions to competitive programming problems from various online judges, wri
 | [`Misc`](Misc) | [SPOJ](https://www.spoj.com), [Timus](https://acm.timus.ru), [CodeChef](https://www.codechef.com), [Toph](https://toph.co), [UVALive](https://icpcarchive.ecs.baylor.edu) | 33 | C++, C |
 | | **Total** | **1071** | |
 
-## Naming Convention
+## Profiles
 
-Every solution file is named after the judge's problem ID and the official problem title:
-
-```
-<Problem ID> - <Problem Title>.<ext>
-```
-
-| Judge | Problem ID | Example |
-|---|---|---|
-| UVa, LightOJ, LeetCode | Problem number | `UVa/10004 - Bicoloring.cpp` |
-| Codeforces | Contest number + problem index | `Codeforces/1914A - Problemsolving Log.cpp` |
-| HackerRank | No numeric ID, so the title only | `HackerRank/Roads and Libraries.cpp` |
-
-Solutions to the same problem in different languages share the name and differ only by extension, e.g. `LeetCode/1 - Two Sum.cpp` and `LeetCode/1 - Two Sum.py`.
-
-When a problem has more than one solution using different approaches, the approach goes in parentheses at the end of the name:
-
-```
-LightOJ/1080 - Binary Simulation (BIT).cpp
-LightOJ/1080 - Binary Simulation (Segment Tree).cpp
-LightOJ/1080 - Binary Simulation (Segment Tree with Lazy Propagation).cpp
-```
-
-Titles keep their official spelling and capitalization. Characters that are awkward in filenames are dropped: trailing periods, `/ \ : * ? " < > |`, and non-ASCII letters.
-
-HackerRank solutions from a specific contest are kept in a subfolder named after the contest, for example `HackerRank/Week of Code 36/`.
+| Judge | Handle |
+|---|---|
+| LeetCode | [solaimanhosen](https://leetcode.com/u/solaimanhosen/) |
+| HackerRank | [solaimanhosen](https://www.hackerrank.com/profile/solaimanhosen) |
+| UVa | solaimanhosen |
+| LightOJ | [solaimanhosen](https://lightoj.com/user/solaimanhosen) |
+| Codeforces | [solaimanhosen](https://codeforces.com/profile/solaimanhosen) |
+| Virtual Judge | [panda_boy](https://vjudge.net/user/panda_boy) |
 
 ## Repository Layout
 
@@ -59,6 +42,8 @@ HackerRank solutions from a specific contest are kept in a subfolder named after
     ├── Toph/
     └── UVALive/
 ```
+
+Files are named `<Problem ID> - <Problem Title>.<ext>` using the judge's official title, e.g. `UVa/10004 - Bicoloring.cpp` or `Codeforces/1914A - Problemsolving Log.cpp`. HackerRank and Toph have no numeric IDs, so their files use the title only. A second solution to the same problem with a different approach adds it in parentheses, e.g. `LightOJ/1080 - Binary Simulation (Segment Tree).cpp`.
 
 ## Running a Solution
 
@@ -82,4 +67,4 @@ LeetCode and HackerRank solutions are written for the judge's online editor, so 
 
 ## Misc
 
-[`Misc/template.cpp`](Misc/template.cpp) is the starter template I use for contests: common macros, a fast input reader, and `fli()` / `flo()` helpers that redirect I/O to `in.txt` / `out.txt` for local testing. `Misc/` also has a few small C++ practice snippets that aren't judge problems, plus solutions from judges I only solved a handful of problems on: [`Timus`](Misc/Timus) (12), [`SPOJ`](Misc/SPOJ) (10), [`CodeChef`](Misc/CodeChef) (6), [`Toph`](Misc/Toph) (4) and [`UVALive`](Misc/UVALive) (1). They follow the same naming convention; SPOJ and CodeChef files use the problem code as the ID, and Toph files use the title only.
+[`Misc/template.cpp`](Misc/template.cpp) is the starter template I use for contests: common macros, a fast input reader, and `fli()` / `flo()` helpers that redirect I/O to `in.txt` / `out.txt` for local testing. `Misc/` also has a few small C++ practice snippets that aren't judge problems, plus solutions from judges I only solved a handful of problems on: [`Timus`](Misc/Timus) (12), [`SPOJ`](Misc/SPOJ) (10), [`CodeChef`](Misc/CodeChef) (6), [`Toph`](Misc/Toph) (4) and [`UVALive`](Misc/UVALive) (1). SPOJ and CodeChef files use the problem code as the ID.
