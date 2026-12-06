@@ -8,11 +8,11 @@ My solutions to competitive programming problems from various online judges, wri
 |---|---|---:|---|
 | [`LeetCode`](LeetCode) | [LeetCode](https://leetcode.com) | 504 | C++, Python, Java, Kotlin, C#, C, SQL |
 | [`HackerRank`](HackerRank) | [HackerRank](https://www.hackerrank.com) | 231 | Python, C++, C, JavaScript |
-| [`UVa`](UVa) | [UVa Online Judge](https://onlinejudge.org) | 105 | C++, C, Python |
+| [`UVa`](UVa) | [UVa Online Judge](https://onlinejudge.org) | 106 | C++, C, Python |
 | [`LightOJ`](LightOJ) | [LightOJ](https://lightoj.com) | 79 | C++, Java |
 | [`Codeforces`](Codeforces) | [Codeforces](https://codeforces.com) | 49 | C++, C# |
 | [`neetcode-submissions`](https://github.com/solaimanhosen/neetcode-submissions) | [NeetCode](https://neetcode.io) | 20 | Python |
-| | **Total** | **988** | |
+| | **Total** | **989** | |
 
 ## Naming Convention
 
